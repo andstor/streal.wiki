@@ -5,3 +5,4 @@
 
 ## Responsiveness
 * All designs should be built with responsiveness in mind.
+* Minimum support is desktop and mobile.
