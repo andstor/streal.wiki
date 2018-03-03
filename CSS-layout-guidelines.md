@@ -1,4 +1,4 @@
-# CSS Layout Guidelines
+# CSS layout guidelines
 
 ## Grid
 * Utilize [CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) as a foundation for the main layout of all pages.
