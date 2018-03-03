@@ -1,5 +1,3 @@
-# CSS Style Guidelines
-
 ## General
 
  * Use UTF-8 encoding.
