@@ -1,4 +1,4 @@
-# CSS Style Guide
+# CSS Style Guidelines
 
 ## General
 
