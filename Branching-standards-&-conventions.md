@@ -177,4 +177,4 @@ $ git push origin :hotfix-id                        // deletes the remote branch
 *[gitflow-model.src.key](http://cl.ly/3V1b0c2F1H4024173S1M)*
 For further reading, see here [GitFlow](http://nvie.com/posts/a-successful-git-branching-model/)
 
-Artickle based upon digitaljhelms's [Git/GitHub branching standards & conventions ](https://gist.github.com/digitaljhelms/4287848)
+Article based upon digitaljhelms's [Git/GitHub branching standards & conventions ](https://gist.github.com/digitaljhelms/4287848)
